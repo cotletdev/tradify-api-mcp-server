@@ -137,7 +137,7 @@ As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call i
 
 #### Why are my Tradify invoices not showing up in MYOB, and how do I make them sync again?
 
-Partly. Cotlet cannot repair Tradify's MYOB connection. With Cotlet, your agent lists the Tradify invoices missing in MYOB and can enter them in MYOB one by one, both signed in in your Cloud Browser. Nothing is entered until you say yes.
+Partly. Cotlet cannot repair Tradify's MYOB connection. With Cotlet, your agent lists the Tradify invoices missing in MYOB and enters them in MYOB one by one, both signed in in your Cloud Browser. Nothing is entered until you say yes. Why the connection stopped is not shown on any Tradify screen.
 
 Ask your agent: "List Tradify invoices from the last 30 days that are not in MYOB, with number, customer and total."
 
@@ -145,7 +145,7 @@ As an API endpoint: Yes. Save the missing-invoice check as an endpoint in Cotlet
 
 #### How do I combine several Tradify jobs into one invoice and control when payment reminders go out?
 
-Partly. With Cotlet, your agent gathers one customer's finished Tradify jobs with their totals and builds the invoice the way Tradify's screens allow. For reminders, it lists unpaid invoices and drafts each reminder, so nothing goes out until you say yes.
+Yes. With Cotlet, your agent gathers one customer's finished Tradify jobs with their totals, builds the combined invoice and sets when payment reminders go out for it. Every day an automation in the cloud sends reminders for unpaid invoices. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List this customer's finished Tradify jobs with totals, then list their unpaid invoices and draft one reminder for each."
 
@@ -157,7 +157,7 @@ Ask your agent: "Write a job report for this Tradify job with its notes and phot
 
 #### How do I stop Tradify sending every contact at a customer's business the invoices and service reports, and add separate accounts and site contacts?
 
-Partly. Tradify decides who gets invoices from each customer's contact settings. With Cotlet, your agent goes through a customer's contacts and sets who receives invoices and who is only a site contact, as far as Tradify's screens allow. Nothing changes until you say yes.
+Yes. Tradify decides who gets invoices from each customer's contact settings. With Cotlet, your agent goes through a customer's contacts and sets who receives invoices and who is only a site contact. Nothing is changed until you say yes. After that it does the rest of your customers on its own.
 
 Ask your agent: "Open this customer's contacts in Tradify and set only the accounts person to receive invoices. Show me the changes first."
 
@@ -219,7 +219,7 @@ As an API endpoint: Yes. Save the timesheet read as an endpoint in Cotlet and ca
 
 #### How do I sync my Tradify schedule both ways with Google Calendar so my wife sees my week?
 
-Partly. Tradify brings Google Calendar into Tradify one way only. With Cotlet, your agent copies your Tradify week into Google Calendar, signed in in the same Cloud Browser. Nothing is added until you say yes.
+Yes. Tradify brings Google Calendar into Tradify one way only. With Cotlet, an automation in the cloud copies your Tradify week into Google Calendar every 15 minutes, signed in in the same Cloud Browser, so your wife sees it. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Copy my Tradify schedule for next week into my Google Calendar, one event per job with site address."
 
@@ -257,7 +257,7 @@ Ask your agent: "Take the customers in this spreadsheet and add each to Tradify 
 
 #### How do I move my Tradify job history into ServiceM8?
 
-Partly. With Cotlet, your agent reads your job history in Tradify and adds it to ServiceM8, both signed in in your Cloud Browser. ServiceM8's own import may suit large volumes better, and nothing is created until you say yes.
+Yes. With Cotlet, your agent reads your job history in Tradify and adds it to ServiceM8, both signed in in your Cloud Browser. ServiceM8's own import may suit large volumes better. Nothing is created until you say yes. After that it moves the whole history on its own.
 
 Ask your agent: "Read my Tradify jobs from this year and add them to ServiceM8 with customer, address and total. Show me the first five first."
 
